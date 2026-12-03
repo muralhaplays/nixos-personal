@@ -3,7 +3,7 @@
 
   outputs = { self, nixpkgs, ... }: {
     nixosConfigurations.muralhaplays-nixos = nixpkgs.lib.nixosSystem {
-      modules = [ ./configuration.nix ];
+      modules = [ ./hosts/muralhaplays-nixos/default.nix ];
     };
   };
 }
