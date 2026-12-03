@@ -50,6 +50,7 @@
     git
     neovim
     claude-code
+    ghostty
   ];
 
   programs.firefox.enable = true;
