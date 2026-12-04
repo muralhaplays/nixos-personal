@@ -12,6 +12,7 @@
     ghostty
     vscode
     zen-browser.packages.${pkgs.system}.default
+    zed-editor
   ];
 
   programs.firefox.enable = true;
