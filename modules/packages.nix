@@ -2,8 +2,7 @@
 {
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
   nixpkgs.config.allowUnfree = true;
-  nixpkgs.config.allowUnfreePredicate = pkg:
-    builtins.elem (lib.getName pkg) [ "claude-code" ];
+  nixpkgs.config.permittedInsecurePackages = [ "openssl-1.1.1w" ];
 
   environment.systemPackages = with pkgs; [
     git
@@ -13,6 +12,7 @@
     vscode
     zen-browser.packages.${pkgs.system}.default
     zed-editor
+    sublime4
   ];
 
   programs.firefox.enable = true;
