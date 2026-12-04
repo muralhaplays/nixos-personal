@@ -1,4 +1,4 @@
-{ pkgs, lib, ... }:
+{ pkgs, lib, zen-browser, ... }:
 {
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
   nixpkgs.config.allowUnfree = true;
@@ -10,6 +10,8 @@
     neovim
     claude-code
     ghostty
+    vscode
+    zen-browser.packages.${pkgs.system}.default
   ];
 
   programs.firefox.enable = true;
