@@ -4,7 +4,7 @@
 
   outputs = { self, nixpkgs, zen-browser, ... }: {
     nixosConfigurations.muralhaplays-nixos = nixpkgs.lib.nixosSystem {
-      specialArgs = { inherit zen-browser };
+      specialArgs = { inherit zen-browser; };
       modules = [ ./hosts/muralhaplays-nixos/default.nix ];
     };
   };
